@@ -1,0 +1,20 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Testing cache
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+
+# Private user data
+input/
+output/
+data/
+
+# Log files
+*.log
